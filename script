@@ -1,0 +1,11 @@
+// PRELOADER
+window.addEventListener("load", () => {
+  document.getElementById("preloader").style.display = "none";
+});
+
+// SMOOTH EFFECT SIMPLE
+document.querySelectorAll("a").forEach(a => {
+  a.addEventListener("click", e => {
+    e.preventDefault();
+  });
+});

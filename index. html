@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>ADAM | Luxury Dining</title>
+  <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+
+<!-- PRELOADER -->
+<div id="preloader">
+  <h1>ADAM</h1>
+</div>
+
+<!-- NAV -->
+<header>
+  <div class="logo">ADAM</div>
+  <ul class="nav">
+    <li><a href="#hero">Home</a></li>
+    <li><a href="#about">About</a></li>
+    <li><a href="#menu">Menu</a></li>
+    <li><a href="#contact">Contact</a></li>
+  </ul>
+</header>
+
+<!-- HERO -->
+<section id="hero">
+  <div class="hero-content">
+    <h1>ADAM</h1>
+    <p>Luxury Fine Dining Experience</p>
+    <div class="btns">
+      <button>View Menu</button>
+      <button>Reserve</button>
+    </div>
+  </div>
+</section>
+
+<!-- ABOUT -->
+<section id="about">
+  <h2>About Us</h2>
+  <p>Experience luxury dining in a modern black & white aesthetic.</p>
+</section>
+
+<!-- MENU -->
+<section id="menu">
+  <h2>Menu</h2>
+  <div class="menu-grid">
+    <div>Steak - $28</div>
+    <div>Chicken Alfredo - $18</div>
+    <div>Salmon - $24</div>
+    <div>Wagyu Burger - $22</div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact">
+  <h2>Contact</h2>
+  <p>Phone: +20 000 000 000</p>
+</section>
+
+<footer>
+  <p>© 2026 ADAM Restaurant</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
